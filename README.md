@@ -208,8 +208,26 @@ Refer to [MY_AI_USAGE.md](MY_AI_USAGE.md) for the AI usage disclosure and comple
 
 ## Screenshots and Test Reports
 
-- Application screenshots are maintained in the `screenshots/` directory.
-- Test documentation and reports are maintained in the `test-report/` directory.
+## Screenshots
+
+### Login Page
+![Login Page](screenshots/01-login.png)
+
+### Events Dashboard
+![Events Dashboard](screenshots/02-events-dashboard.png)
+
+### Booking Interface
+![Booking Interface](screenshots/04-booking-interface.png)
+
+### My Bookings
+![My Bookings](screenshots/05-my-bookings.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/06-admin-dashboard.png)
+
+## Test Reports
+
+Test documentation and reports are maintained in the `test-report/` directory.
 
 ## Development Approach
 
